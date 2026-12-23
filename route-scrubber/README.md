@@ -1,0 +1,4 @@
+# Coastline Reel
+Original coastal railway anime window scene with a real seekable fictional journey across six stops in 60 minutes. Use the native range, previous/next stop or exact stop buttons; the train's rendered position follows elapsed time, marker states are actual, and announcement, next-stop interval and distance update together. Distance is a linear interpolation between explicitly sample stop distances, not real GPS or travel data. No bookings or live transport information.
+
+Serve standalone or install a local package archive using `npm pack ./route-scrubber`. Reserved package name, no npm publishing. Original WebP: `assets/window-traveler.webp`. Accessible keyboard/touch, reduced motion, no dependencies or network. The bubbling `aozora-route-change` event includes elapsed minutes, interpolated distance, previous/current stop, next stop and whether exactly at a stop.
