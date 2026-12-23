@@ -1,0 +1,4 @@
+# Last Postcard
+An original illustrated anime railway traveler writing a postcard. Edit a title (42 characters) and message (150 characters), select one of three print tints, and preview a real locally rendered 1200 × 800 canvas. The download button exports the actual current artwork and text as PNG without uploads. Text wraps, font sizes shrink to fit, and excessive line breaks disable download until corrected. Reset restores the sample postcard. Fictional railway artwork, not a real travel record. Avoid entering sensitive details.
+
+Serve this standalone folder via a local static HTTP server so artwork is same-origin for canvas export; use `npm pack ./journey-postcard` to install a local archive. Package name reserved, no npm publishing. Original generated WebP `assets/seaside-postcard.webp`. No external dependencies or network, native keyboard/touch controls. The bubbling `aozora-postcard-change` event reports current text, tint, dimensions and readiness.
