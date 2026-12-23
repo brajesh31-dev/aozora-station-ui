@@ -1,0 +1,4 @@
+# Window Seat
+An original coastal railway anime conductor and a tactile mock seat planner. Six rows of four fictional seats; four examples are unavailable. Select or unselect up to your chosen party size (1–4). Lowering the size below selected seats is rejected rather than silently removing seats. The paper ticket and conductor's dialogue reflect actual selections. Clear restores an empty plan. This is a fictional local UI demonstration, not a real reservation or payment service.
+
+Serve standalone or pack locally with `npm pack ./seat-planner` from the collection root. Package name reserved, no npm publishing. Original generated WebP: `assets/coastal-conductor.webp`. Native buttons, keyboard and reduced-motion support; no dependencies or network. The bubbling `aozora-seats-change` event contains party size, selected IDs and unavailable demo IDs.
