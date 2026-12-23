@@ -1,0 +1,4 @@
+# Signal Bell
+An original coastal anime platform dispatcher with a vintage analog station clock and real state-derived fictional departure strips. The simulation runs from 07:00 through 08:15. Upcoming trains board in the final five minutes before showtime, are departing exactly at the listed minute and are departed afterward. Adjust with the native slider, ±5 minutes, reset or reversible playback at one simulated minute per second. No live time, actual transport information, booking or dispatch control.
+
+Serve standalone or pack locally via `npm pack ./departure-clock`. Reserved package name; no npm publishing. Original generated WebP: `assets/platform-dispatcher.webp`. Native keyboard/touch controls, reduced-motion option, no dependencies or network. The bubbling `aozora-clock-change` event includes simulated time, elapsed minutes, playback state and copied departure status collection.
