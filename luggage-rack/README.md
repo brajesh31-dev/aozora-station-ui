@@ -1,0 +1,4 @@
+# Luggage Ledger
+An original carriage porter anime scene with two tactile slot racks, capacity six and five. Six fictional cases need one to three contiguous slots. First-fit placement searches an available contiguous segment. Failed moves preserve existing placement; release makes exact slots free; reset restores the example. Free counts include all empty slots even if fragmented. This is a local allocation model, not real train luggage policy, weight guidance or a booking.
+
+Serve standalone or pack locally using `npm pack ./luggage-rack`. Package name reserved, not published on npm. Original generated WebP `assets/carriage-porter.webp`, native keyboard select controls, textual counts and accessible occupancy description, reduced motion. No dependencies or network. The bubbling `aozora-luggage-change` event provides copied racks, assignments and occupied slot count.
