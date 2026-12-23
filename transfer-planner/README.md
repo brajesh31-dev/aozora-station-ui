@@ -1,0 +1,4 @@
+# Junction Ticket
+An illustrated anime railway junction traveler and two folded fictional through tickets. Choose the first train and a minimum transfer interval from 0–120 minutes; actual same-day onward trains meeting the chosen minimum are shown. Select one eligible onward leg to calculate transfer wait and total journey duration. A changed filter clears only an ineligible selected onward ticket. This is a local fictional timetable demonstration, not a real journey or transfer guarantee.
+
+Serve standalone or pack locally using `npm pack ./transfer-planner`. Package name reserved, no npm publishing. Original WebP `assets/junction-traveler.webp`. Native keyboard/touch controls and reduced-motion support. The bubbling `aozora-transfer-change` event includes copied first leg, eligible trains, chosen leg, interval and journey duration. No dependencies or network.
