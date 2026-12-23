@@ -1,0 +1,33 @@
+{
+  "name": "@brajesh31-dev/aozora-station-ui",
+  "version": "0.1.0",
+  "description": "Eight original illustrated anime railway journey controls.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "seat-planner",
+    "timetable-board",
+    "transfer-planner",
+    "route-scrubber",
+    "luggage-rack",
+    "departure-clock",
+    "fare-ticket",
+    "journey-postcard"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/aozora-station-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "railway",
+    "ui"
+  ]
+}
