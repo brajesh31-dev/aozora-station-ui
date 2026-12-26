@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Correct an inaccurate source, API, scope or availability claim.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing document and exact revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Incorrect or missing guidance and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed accurate correction
+      description: Preserve eight existing controls, original art and source, distinguish source/Pages/code-only artifact.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Actual path/link/test evidence
+      description: No passenger details, tickets, private travel data or personal notes.
