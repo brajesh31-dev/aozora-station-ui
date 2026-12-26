@@ -1,0 +1,42 @@
+name: Existing railway control bug
+description: Report a reproducible problem in an existing chapter or gallery.
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Existing chapter or route
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Exact source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed and expected actual model behavior
+      description: Selection, eligibility, time, bounds, output or reset.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal synthetic reproduction
+      description: Browser, width, input, motion, local or embedded.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Non-sensitive evidence and test limitations
+      description: No actual passenger, ticket, travel, private note or vulnerability information.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting safety
+      options:
+        - label: I omitted private data and am not publicly disclosing a vulnerability.
+          required: true
