@@ -15,3 +15,7 @@ Seat Planner, Timetable Board, Transfer Planner, Route Scrubber, Luggage Rack, D
 5. Registry submission deferred; planned names do not establish public npm availability. No source or workflow mutation is implied by this document.
 
 See [testing](testing.md), [governance](governance.md), [license](../LICENSE).
+
+## Actual preview publication
+
+On 26 December 2026, source commit `9e1aeb1c6227ef0937e6c3352938b77e5949da6b` passed the four required hosted gates. Nine public GitHub Packages and nine named GitHub prereleases were independently verified. The [release run](https://github.com/brajesh31-dev/aozora-station-ui/actions/runs/51971245109) passed all ten jobs and all 27 attachments matched local hashes and sizes. See [distribution](DISTRIBUTION.md) and [exact archive inventory](STAGING-INVENTORY.md). The npm personal and organization archives are stage-ready but have not been submitted. Direct jsDelivr byte verification remains unverified due to the network restriction; standalone gallery remains live.
