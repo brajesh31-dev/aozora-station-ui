@@ -1,0 +1,86 @@
+{
+  "slug": "seat-planner",
+  "event": "aozora-seats-change",
+  "targetId": "seats",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "partySize": 2,
+    "selected": [],
+    "unavailable": [
+      "1A",
+      "2D",
+      "4B",
+      "5C"
+    ]
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Seat 1B\"]",
+      "expect": {
+        "partySize": 2,
+        "selected": [
+          "1B"
+        ],
+        "unavailable": [
+          "1A",
+          "2D",
+          "4B",
+          "5C"
+        ]
+      }
+    },
+    {
+      "action": "press",
+      "selector": "button[aria-label=\"Seat 2A\"]",
+      "expect": {
+        "partySize": 2,
+        "selected": [
+          "1B",
+          "2A"
+        ],
+        "unavailable": [
+          "1A",
+          "2D",
+          "4B",
+          "5C"
+        ]
+      },
+      "value": "Space"
+    },
+    {
+      "action": "select",
+      "selector": "#party",
+      "expect": {
+        "partySize": 2,
+        "selected": [
+          "1B",
+          "2A"
+        ],
+        "unavailable": [
+          "1A",
+          "2D",
+          "4B",
+          "5C"
+        ]
+      },
+      "value": "1"
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": {
+        "partySize": 2,
+        "selected": [],
+        "unavailable": [
+          "1A",
+          "2D",
+          "4B",
+          "5C"
+        ]
+      }
+    }
+  ]
+}
