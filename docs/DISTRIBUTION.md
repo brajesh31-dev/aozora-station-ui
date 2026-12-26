@@ -8,14 +8,14 @@ These are DOM enhancements for documented native HTML, not custom elements or fr
 
 ## Exact preview package scope
 
-| Destination | Scope | Candidate archives |
+| Destination | Scope | Archives |
 |---|---|---:|
 | GitHub Packages (original code only) | @brajesh31-dev | 9 |
 | Personal npm stage-ready (not submitted) | @brajesh31 | 9 |
 | Organization npm stage-ready (not submitted) | @brajesh31-dev | 9 |
 | Umbrella and named component GitHub prereleases | This repository | 9 |
 
-The intended version is 0.1.0. Install only after confirming that exact scope, version and registry are available. GitHub Packages and public npm are distinct registries. The owner's public npm staging deferral applies to both npm scopes.
+Version 0.1.0 was verified published to GitHub Packages only. Install only after confirming that exact scope, version and registry are available. GitHub Packages and public npm are distinct registries. The owner's public npm staging deferral applies to both npm scopes.
 
 ## Exact component entry points
 
@@ -68,3 +68,7 @@ Archive preparation does not submit to either public npm scope. The owner reques
 ## Privacy, maintenance and rights
 
 The controls represent fictional railway scenarios and local state. No real reservation, fare transaction, traveler tracking or transportation service is performed. Last Postcard keeps user-supplied text and image processing local; export only the intended image and text. See [privacy](privacy.md), [security](../SECURITY.md), [accessibility](accessibility.md) and [governance](governance.md). A checksum proves equality against the referenced bytes, not authorship or legal rights. Original software and derived event types are MIT; separate artwork and other media are excluded from these packages.
+
+## Verified release and archive evidence
+
+The exact-source release commit is `9e1aeb1c6227ef0937e6c3352938b77e5949da6b`. All nine public GitHub packages and named prereleases (eight controls plus umbrella) were verified, with all 27 attached archive, evidence and checksum assets matching local SHA-256 hashes and sizes. The [publication run](https://github.com/brajesh31-dev/aozora-station-ui/actions/runs/51971245109) passed all ten jobs. The [durable archive inventory](STAGING-INVENTORY.md) preserves 27 exact archives across GitHub and the two deferred npm scopes. The 18 npm-scope archives remain unsubmitted. Source and installed-browser tests passed; nine live canonical routes and sitemap metadata were verified. Direct jsDelivr byte verification was blocked by network policy, so it is not claimed.
