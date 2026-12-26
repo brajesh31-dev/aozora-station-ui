@@ -1,0 +1,199 @@
+{
+  "slug": "luggage-rack",
+  "event": "aozora-luggage-change",
+  "targetId": "luggage",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "racks": {
+      "A": [
+        "L",
+        "L",
+        "L",
+        null,
+        null,
+        null
+      ],
+      "B": [
+        "M",
+        "M",
+        null,
+        null,
+        null
+      ]
+    },
+    "assignments": [
+      {
+        "id": "L",
+        "rack": "A",
+        "start": 0
+      },
+      {
+        "id": "M",
+        "rack": "B",
+        "start": 0
+      }
+    ],
+    "occupied": 5
+  },
+  "steps": [
+    {
+      "action": "select",
+      "selector": "select[aria-label=\"Assign Travel trunk\"]",
+      "expect": {
+        "racks": {
+          "A": [
+            "L",
+            "L",
+            "L",
+            "T",
+            "T",
+            "T"
+          ],
+          "B": [
+            "M",
+            "M",
+            null,
+            null,
+            null
+          ]
+        },
+        "assignments": [
+          {
+            "id": "L",
+            "rack": "A",
+            "start": 0
+          },
+          {
+            "id": "M",
+            "rack": "B",
+            "start": 0
+          },
+          {
+            "id": "T",
+            "rack": "A",
+            "start": 3
+          }
+        ],
+        "occupied": 8
+      },
+      "value": "A"
+    },
+    {
+      "action": "select",
+      "selector": "select[aria-label=\"Assign Small case\"]",
+      "expect": {
+        "racks": {
+          "A": [
+            "L",
+            "L",
+            "L",
+            "T",
+            "T",
+            "T"
+          ],
+          "B": [
+            "M",
+            "M",
+            null,
+            null,
+            null
+          ]
+        },
+        "assignments": [
+          {
+            "id": "L",
+            "rack": "A",
+            "start": 0
+          },
+          {
+            "id": "M",
+            "rack": "B",
+            "start": 0
+          },
+          {
+            "id": "T",
+            "rack": "A",
+            "start": 3
+          }
+        ],
+        "occupied": 8
+      },
+      "value": "A"
+    },
+    {
+      "action": "select",
+      "selector": "select[aria-label=\"Assign Medium case\"]",
+      "expect": {
+        "racks": {
+          "A": [
+            "L",
+            "L",
+            "L",
+            "T",
+            "T",
+            "T"
+          ],
+          "B": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "assignments": [
+          {
+            "id": "L",
+            "rack": "A",
+            "start": 0
+          },
+          {
+            "id": "T",
+            "rack": "A",
+            "start": 3
+          }
+        ],
+        "occupied": 6
+      },
+      "value": ""
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "racks": {
+          "A": [
+            "L",
+            "L",
+            "L",
+            null,
+            null,
+            null
+          ],
+          "B": [
+            "M",
+            "M",
+            null,
+            null,
+            null
+          ]
+        },
+        "assignments": [
+          {
+            "id": "L",
+            "rack": "A",
+            "start": 0
+          },
+          {
+            "id": "M",
+            "rack": "B",
+            "start": 0
+          }
+        ],
+        "occupied": 5
+      }
+    }
+  ]
+}
