@@ -9,6 +9,9 @@ on:
     - cron: '59 4 * * 2'
 
 permissions: {}
+concurrency:
+  group: aozora-codeql-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   analyze:
