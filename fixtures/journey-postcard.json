@@ -1,0 +1,87 @@
+{
+  "slug": "journey-postcard",
+  "event": "aozora-postcard-change",
+  "targetId": "postcard",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "title": "Along the blue coast",
+    "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+    "theme": "azure",
+    "width": 1200,
+    "height": 800,
+    "ready": true
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#title",
+      "expect": {
+        "title": "Coastline memory",
+        "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+        "theme": "azure",
+        "width": 1200,
+        "height": 800,
+        "ready": true
+      },
+      "value": "Coastline memory"
+    },
+    {
+      "action": "select",
+      "selector": "#theme",
+      "expect": {
+        "title": "Coastline memory",
+        "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+        "theme": "sage",
+        "width": 1200,
+        "height": 800,
+        "ready": true
+      },
+      "value": "sage"
+    },
+    {
+      "action": "fill",
+      "selector": "#note",
+      "expect": {
+        "title": "Coastline memory",
+        "note": "Morning at the platform.",
+        "theme": "sage",
+        "width": 1200,
+        "height": 800,
+        "ready": true
+      },
+      "value": "Morning at the platform."
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "title": "Along the blue coast",
+        "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+        "theme": "azure",
+        "width": 1200,
+        "height": 800,
+        "ready": true
+      }
+    }
+  ],
+  "initialPermittedPrefix": [
+    {
+      "title": "Along the blue coast",
+      "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+      "theme": "azure",
+      "width": 1200,
+      "height": 800,
+      "ready": false
+    },
+    {
+      "title": "Along the blue coast",
+      "note": "The train rolled past sunlit water and little seaside stations. A quiet afternoon I want to remember.",
+      "theme": "azure",
+      "width": 1200,
+      "height": 800,
+      "ready": true
+    }
+  ]
+}
