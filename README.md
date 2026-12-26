@@ -124,3 +124,7 @@ The original code has the existing [MIT license](LICENSE). Original generated ar
 ## Installable code-only previews
 
 See the [distribution guide](docs/DISTRIBUTION.md) for all eight standalone package commands, the umbrella subpaths, integrity checks and explicit npm staging deferral. The original illustrated gallery remains separate.
+
+### Verified v0.1.0 code-only distribution
+
+The eight original runtime/style/type packages and one umbrella are now public via GitHub Packages. [Nine named prereleases](https://github.com/brajesh31-dev/aozora-station-ui/releases) include exact archive evidence and checksums, all 27 release assets verified. [Release workflow](https://github.com/brajesh31-dev/aozora-station-ui/actions/runs/51971245109) · [Complete archive inventory](docs/STAGING-INVENTORY.md) · [Distribution guide](docs/DISTRIBUTION.md). Both public npm scopes remain stage-ready only (18 archives, zero submissions). The gallery and original illustrations stay unchanged; direct jsDelivr bytes remain unverified.
