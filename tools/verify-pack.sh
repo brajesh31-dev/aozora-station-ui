@@ -8,7 +8,7 @@ for TARGET in . $(node -e 'const fs=require("node:fs");for(const f of require(".
   MANIFEST="$ROOT/$TARGET/package.json"
   NAME="$(node -p "require(process.argv[1]).name" "$MANIFEST")"
   DEST="$(mktemp -d "$TMP/pack.XXXXXX")"
-  ARCHIVE="$(npm pack "$ROOT/$TARGET" --pack-destination "$DEST" --ignore-scripts --json | node -e 'let s="";process.stdin.on("data",d=>s+=d);process.stdin.on("end",()=>console.log(JSON.parse(s)[0].filename))')"
+  ARCHIVE="$(npm pack "$ROOT/$TARGET" --pack-destination "$DEST" --offline --ignore-scripts --json | node -e 'let s="";process.stdin.on("data",d=>s+=d);process.stdin.on("end",()=>console.log(JSON.parse(s)[0].filename))')"
   INSTALL="$(mktemp -d "$TMP/install.XXXXXX")"
   (cd "$INSTALL" && npm install --ignore-scripts --no-package-lock --no-fund --no-audit --offline "$DEST/$ARCHIVE" >/dev/null)
   test -f "$INSTALL/node_modules/$NAME/package.json"
