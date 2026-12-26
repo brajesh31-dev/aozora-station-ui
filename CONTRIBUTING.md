@@ -1,0 +1,9 @@
+# Contributing to Aozora Station
+
+Aozora's eight railway-manga chapters are actual local fictional data controls. Current maintenance preserves eight existing titles, native input/state behavior, original scene artwork and gallery design. No new repos, components or decorative padding.
+
+Identify exact affected chapter/path and meaningful problem. Read source-specific README/HTML/JS/CSS, [design](DESIGN.md), [architecture](docs/architecture.md), [integration](docs/integration.md), [testing](docs/testing.md). Native semantic controls and expected DOM IDs differ; do not invent uniform API. Preserve actual selection constraints, sorted results, invalidated eligibility, contiguous first-fit, reset/pause/end states, fictional fare arithmetic and canvas export. Use original notices and art; no new protected assets or audio generation/playback.
+
+Test actual browser/time and local state at existing widths, keyboard/pointer, reduced motion, responsive focus, error/status and reversal. Existing nine browser suites and local source archive installs verify current source; dedicated CodeQL analyzes JavaScript/TypeScript and Actions separately. For docs-only changes verify links, accurate source paths/claims and no fake current pass. Record errors, skipped checks and limitations truthfully.
+
+One genuine changed file per commit on main, subject to repository protections. No artificial issues/PRs, force ref, unrelated edit or weakened tests. Verify exact diff and remote readback. Separate code-only review covers eight original-source candidates (JS/CSS/event type artifacts), no gallery HTML/art/media, no npm submission. For Postcard consumer supply independent authorized same-origin image. Follow [support](SUPPORT.md), [conduct](CODE_OF_CONDUCT.md), [security](SECURITY.md) and [governance](docs/governance.md).
