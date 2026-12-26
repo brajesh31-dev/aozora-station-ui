@@ -1,0 +1,195 @@
+{
+  "slug": "departure-clock",
+  "event": "aozora-clock-change",
+  "targetId": "dispatch",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "simulatedTime": "07:00",
+    "elapsedMinutes": 0,
+    "playing": false,
+    "statuses": [
+      {
+        "departure": "07:07",
+        "destination": "Harbor",
+        "platform": 1,
+        "state": "upcoming"
+      },
+      {
+        "departure": "07:18",
+        "destination": "Pine Bay",
+        "platform": 2,
+        "state": "upcoming"
+      },
+      {
+        "departure": "07:27",
+        "destination": "Seabreeze",
+        "platform": 3,
+        "state": "upcoming"
+      },
+      {
+        "departure": "07:40",
+        "destination": "Harbor",
+        "platform": 1,
+        "state": "upcoming"
+      },
+      {
+        "departure": "07:55",
+        "destination": "Hillside",
+        "platform": 2,
+        "state": "upcoming"
+      },
+      {
+        "departure": "08:10",
+        "destination": "Seabreeze",
+        "platform": 3,
+        "state": "upcoming"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#forward",
+      "expect": {
+        "simulatedTime": "07:05",
+        "elapsedMinutes": 5,
+        "playing": false,
+        "statuses": [
+          {
+            "departure": "07:07",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "boarding"
+          },
+          {
+            "departure": "07:18",
+            "destination": "Pine Bay",
+            "platform": 2,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:27",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:40",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:55",
+            "destination": "Hillside",
+            "platform": 2,
+            "state": "upcoming"
+          },
+          {
+            "departure": "08:10",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "upcoming"
+          }
+        ]
+      }
+    },
+    {
+      "action": "press",
+      "selector": "#time",
+      "expect": {
+        "simulatedTime": "08:15",
+        "elapsedMinutes": 75,
+        "playing": false,
+        "statuses": [
+          {
+            "departure": "07:07",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "departed"
+          },
+          {
+            "departure": "07:18",
+            "destination": "Pine Bay",
+            "platform": 2,
+            "state": "departed"
+          },
+          {
+            "departure": "07:27",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "departed"
+          },
+          {
+            "departure": "07:40",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "departed"
+          },
+          {
+            "departure": "07:55",
+            "destination": "Hillside",
+            "platform": 2,
+            "state": "departed"
+          },
+          {
+            "departure": "08:10",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "departed"
+          }
+        ]
+      },
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "simulatedTime": "07:00",
+        "elapsedMinutes": 0,
+        "playing": false,
+        "statuses": [
+          {
+            "departure": "07:07",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:18",
+            "destination": "Pine Bay",
+            "platform": 2,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:27",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:40",
+            "destination": "Harbor",
+            "platform": 1,
+            "state": "upcoming"
+          },
+          {
+            "departure": "07:55",
+            "destination": "Hillside",
+            "platform": 2,
+            "state": "upcoming"
+          },
+          {
+            "departure": "08:10",
+            "destination": "Seabreeze",
+            "platform": 3,
+            "state": "upcoming"
+          }
+        ]
+      }
+    }
+  ]
+}
