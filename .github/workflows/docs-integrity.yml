@@ -1,0 +1,25 @@
+name: Documentation and typed contract integrity
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.md', 'types/**', 'fixtures/**', 'tools/verify-docs.py', '.github/workflows/docs-integrity.yml']
+  pull_request:
+    paths: ['**/*.md', 'types/**', 'fixtures/**', 'tools/verify-docs.py', '.github/workflows/docs-integrity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: aozora-docs-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify documentation, fixture inventory and event types
+        run: |
+          python3 tools/verify-docs.py .
+          npm install --prefix "$RUNNER_TEMP/aozora-types" --ignore-scripts --no-audit --no-fund typescript@5.6.3
+          "$RUNNER_TEMP/aozora-types/node_modules/.bin/tsc" --noEmit --strict --lib ES2022,DOM --module NodeNext --moduleResolution NodeNext types/*.d.ts
