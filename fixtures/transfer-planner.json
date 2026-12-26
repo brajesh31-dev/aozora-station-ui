@@ -1,0 +1,250 @@
+{
+  "slug": "transfer-planner",
+  "event": "aozora-transfer-change",
+  "targetId": "junction",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "first": {
+      "departure": "07:10",
+      "arrival": "07:38"
+    },
+    "minimumTransfer": 15,
+    "eligible": [
+      {
+        "i": 1,
+        "dep": "08:00",
+        "arr": "08:32",
+        "gap": 22
+      },
+      {
+        "i": 2,
+        "dep": "08:45",
+        "arr": "09:20",
+        "gap": 67
+      },
+      {
+        "i": 3,
+        "dep": "09:00",
+        "arr": "09:37",
+        "gap": 82
+      },
+      {
+        "i": 4,
+        "dep": "10:05",
+        "arr": "10:40",
+        "gap": 147
+      },
+      {
+        "i": 5,
+        "dep": "11:00",
+        "arr": "11:35",
+        "gap": 202
+      },
+      {
+        "i": 6,
+        "dep": "11:45",
+        "arr": "12:20",
+        "gap": 247
+      }
+    ],
+    "selected": null,
+    "totalMinutes": null
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Choose 08:00 connection\"]",
+      "expect": {
+        "first": {
+          "departure": "07:10",
+          "arrival": "07:38"
+        },
+        "minimumTransfer": 15,
+        "eligible": [
+          {
+            "i": 1,
+            "dep": "08:00",
+            "arr": "08:32",
+            "gap": 22
+          },
+          {
+            "i": 2,
+            "dep": "08:45",
+            "arr": "09:20",
+            "gap": 67
+          },
+          {
+            "i": 3,
+            "dep": "09:00",
+            "arr": "09:37",
+            "gap": 82
+          },
+          {
+            "i": 4,
+            "dep": "10:05",
+            "arr": "10:40",
+            "gap": 147
+          },
+          {
+            "i": 5,
+            "dep": "11:00",
+            "arr": "11:35",
+            "gap": 202
+          },
+          {
+            "i": 6,
+            "dep": "11:45",
+            "arr": "12:20",
+            "gap": 247
+          }
+        ],
+        "selected": {
+          "i": 1,
+          "dep": "08:00",
+          "arr": "08:32",
+          "gap": 22
+        },
+        "totalMinutes": 82
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#minimum",
+      "expect": {
+        "first": {
+          "departure": "07:10",
+          "arrival": "07:38"
+        },
+        "minimumTransfer": 30,
+        "eligible": [
+          {
+            "i": 2,
+            "dep": "08:45",
+            "arr": "09:20",
+            "gap": 67
+          },
+          {
+            "i": 3,
+            "dep": "09:00",
+            "arr": "09:37",
+            "gap": 82
+          },
+          {
+            "i": 4,
+            "dep": "10:05",
+            "arr": "10:40",
+            "gap": 147
+          },
+          {
+            "i": 5,
+            "dep": "11:00",
+            "arr": "11:35",
+            "gap": 202
+          },
+          {
+            "i": 6,
+            "dep": "11:45",
+            "arr": "12:20",
+            "gap": 247
+          }
+        ],
+        "selected": null,
+        "totalMinutes": null
+      },
+      "value": "30"
+    },
+    {
+      "action": "select",
+      "selector": "#first",
+      "expect": {
+        "first": {
+          "departure": "08:05",
+          "arrival": "08:30"
+        },
+        "minimumTransfer": 30,
+        "eligible": [
+          {
+            "i": 3,
+            "dep": "09:00",
+            "arr": "09:37",
+            "gap": 30
+          },
+          {
+            "i": 4,
+            "dep": "10:05",
+            "arr": "10:40",
+            "gap": 95
+          },
+          {
+            "i": 5,
+            "dep": "11:00",
+            "arr": "11:35",
+            "gap": 150
+          },
+          {
+            "i": 6,
+            "dep": "11:45",
+            "arr": "12:20",
+            "gap": 195
+          }
+        ],
+        "selected": null,
+        "totalMinutes": null
+      },
+      "value": "1"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "first": {
+          "departure": "07:10",
+          "arrival": "07:38"
+        },
+        "minimumTransfer": 15,
+        "eligible": [
+          {
+            "i": 1,
+            "dep": "08:00",
+            "arr": "08:32",
+            "gap": 22
+          },
+          {
+            "i": 2,
+            "dep": "08:45",
+            "arr": "09:20",
+            "gap": 67
+          },
+          {
+            "i": 3,
+            "dep": "09:00",
+            "arr": "09:37",
+            "gap": 82
+          },
+          {
+            "i": 4,
+            "dep": "10:05",
+            "arr": "10:40",
+            "gap": 147
+          },
+          {
+            "i": 5,
+            "dep": "11:00",
+            "arr": "11:35",
+            "gap": 202
+          },
+          {
+            "i": 6,
+            "dep": "11:45",
+            "arr": "12:20",
+            "gap": 247
+          }
+        ],
+        "selected": null,
+        "totalMinutes": null
+      }
+    }
+  ]
+}
