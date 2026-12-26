@@ -1,0 +1,31 @@
+name: Accessibility or motion barrier
+description: Report actual native semantics, keyboard/focus, layout or motion concerns.
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Existing chapter and exact source or Pages revision
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Browser, viewport, zoom, input and assistive technology
+      description: Include normal or reduced-motion preference.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Actual barrier and expected result
+      description: Focus, name/role/state, keyboard control, disabled or canvas readiness.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Real acceptance evidence
+      description: Use fictional data, no audio playback or sensitive material.
+    validations:
+      required: true
