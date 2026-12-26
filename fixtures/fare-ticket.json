@@ -1,0 +1,83 @@
+{
+  "slug": "fare-ticket",
+  "event": "aozora-fare-change",
+  "targetId": "fare",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "startZone": 1,
+    "endZone": 3,
+    "zonesCrossed": 2,
+    "base": 12,
+    "zoneCharge": 12,
+    "premium": 0,
+    "passengers": 1,
+    "directions": 1,
+    "totalTokens": 24
+  },
+  "steps": [
+    {
+      "action": "select",
+      "selector": "#service",
+      "expect": {
+        "startZone": 1,
+        "endZone": 3,
+        "zonesCrossed": 2,
+        "base": 12,
+        "zoneCharge": 12,
+        "premium": 8,
+        "passengers": 1,
+        "directions": 1,
+        "totalTokens": 32
+      },
+      "value": "express"
+    },
+    {
+      "action": "select",
+      "selector": "#passengers",
+      "expect": {
+        "startZone": 1,
+        "endZone": 3,
+        "zonesCrossed": 2,
+        "base": 12,
+        "zoneCharge": 12,
+        "premium": 8,
+        "passengers": 3,
+        "directions": 1,
+        "totalTokens": 96
+      },
+      "value": "3"
+    },
+    {
+      "action": "check",
+      "selector": "#return",
+      "expect": {
+        "startZone": 1,
+        "endZone": 3,
+        "zonesCrossed": 2,
+        "base": 12,
+        "zoneCharge": 12,
+        "premium": 8,
+        "passengers": 3,
+        "directions": 2,
+        "totalTokens": 192
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "startZone": 1,
+        "endZone": 3,
+        "zonesCrossed": 2,
+        "base": 12,
+        "zoneCharge": 12,
+        "premium": 0,
+        "passengers": 1,
+        "directions": 1,
+        "totalTokens": 24
+      }
+    }
+  ]
+}
