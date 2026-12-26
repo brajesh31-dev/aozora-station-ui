@@ -1,0 +1,63 @@
+{
+  "slug": "route-scrubber",
+  "event": "aozora-route-change",
+  "targetId": "reel",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "elapsedMinutes": 0,
+    "distanceKm": 0.0,
+    "currentStop": "Aozora",
+    "nextStop": "Pine Bay",
+    "atStop": true
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Seek to Harbor\"]",
+      "expect": {
+        "elapsedMinutes": 19,
+        "distanceKm": 11.0,
+        "currentStop": "Harbor",
+        "nextStop": "Cove Bridge",
+        "atStop": true
+      }
+    },
+    {
+      "action": "press",
+      "selector": "#time",
+      "expect": {
+        "elapsedMinutes": 20,
+        "distanceKm": 11.5,
+        "currentStop": "Harbor",
+        "nextStop": "Cove Bridge",
+        "atStop": false
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#time",
+      "expect": {
+        "elapsedMinutes": 60,
+        "distanceKm": 40,
+        "currentStop": "Seabreeze",
+        "nextStop": null,
+        "atStop": true
+      },
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "elapsedMinutes": 0,
+        "distanceKm": 0.0,
+        "currentStop": "Aozora",
+        "nextStop": "Pine Bay",
+        "atStop": true
+      }
+    }
+  ]
+}
